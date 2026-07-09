@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+
+  /* creative gradient background instead of plain white/gray */
+  background: linear-gradient(135deg, #6a3093, #a044ff, #ff6f91);
+  background-attachment: fixed;
+}
+
+/* Main calculator box */
+.calculator {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  width: 320px;
+}
+
+/* Display screen */
+.display {
+  background-color: #2b2d42;
+  color: #ffe66d;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: right;
+  margin-bottom: 15px;
+  font-size: 30px;
+  font-family: 'Courier New', monospace;
+  overflow-x: auto;
+  white-space: nowrap;
+  min-height: 60px;
+}
+
+/* Button grid using CSS Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn-calc {
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.btn-calc:active {
+  transform: scale(0.93);
+}
+
+/* Number keys - soft teal */
+.btn-number {
+  background-color: #cbe7e3;
+  color: #12343b;
+}
+
+.btn-number:hover {
+  background-color: #b3dbd5;
+}
+
+/* Operator keys - deep violet, matches the background theme */
+.btn-operator {
+  background-color: #6a3093;
+  color: #fff;
+}
+
+.btn-operator:hover {
+  background-color: #58267a;
+}
+
+/* Clear key - warm coral */
+.btn-clear {
+  background-color: #ff6f91;
+  color: #fff;
+}
+
+.btn-clear:hover {
+  background-color: #ff4d76;
+}
+
+/* Equal key - bright lime, stands out on purpose */
+.btn-equal {
+  background-color: #ffd93d;
+  color: #3d2b00;
+}
+
+.btn-equal:hover {
+  background-color: #ffcd0f;
+}
+
+.btn-wide {
+  grid-column: span 2;
+}
